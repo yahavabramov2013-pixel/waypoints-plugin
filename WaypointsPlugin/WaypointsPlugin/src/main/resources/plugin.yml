@@ -1,0 +1,11 @@
+name: WaypointsPlugin
+version: 1.0.0
+main: com.waypoints.plugin.WaypointsPlugin
+api-version: 1.21
+description: Simple waypoints with floating flags and distance display.
+author: Claude
+
+commands:
+  wp:
+    description: Waypoints command
+    usage: /wp <set|list|delete|death|tp> [name]

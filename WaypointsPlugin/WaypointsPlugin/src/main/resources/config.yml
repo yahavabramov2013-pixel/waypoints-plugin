@@ -1,0 +1,3 @@
+max-waypoints-per-player: 10
+death-waypoint-enabled-by-default: false
+flag-render-distance: 100
